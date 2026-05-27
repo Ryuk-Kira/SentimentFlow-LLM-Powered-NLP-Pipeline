@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+transformers
+datasets
+torch
+accelerate
+scikit-learn
+pandas
+pydantic
+python-dotenv
+langchain
+langchain-openai
+pytest
+httpx
+streamlit
